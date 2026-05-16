@@ -1,0 +1,6 @@
+com\example\instascanner\entity\InstagramProfile.class
+com\example\instascanner\repository\InstagramProfileRepository.class
+com\example\instascanner\service\ProfileService.class
+com\example\instascanner\service\ScannerService.class
+com\example\instascanner\controller\ProfileController.class
+com\example\instascanner\InstaScannerApplication.class
